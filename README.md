@@ -6,7 +6,12 @@ QWEENSTORM is a chess engine, and **QWEENSTORM Aura** is the best way to enjoy i
 
 ## Get QWEENSTORM Aura (recommended)
 
+<img src="assets/aura-icon.png" width="64" align="left" alt="Aura">
+
 The full QWEENSTORM experience: play on a 3D board and watch it take on other engines, all in one app.
+
+<br clear="left">
+
 
 **Download the installer from the Releases section on the right side of this page.**
 
